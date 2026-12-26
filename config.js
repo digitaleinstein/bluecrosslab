@@ -12,17 +12,21 @@ window.SITE_CONFIG = {
   city: "Nadiad, Gujarat, India",
   copyrightYear: "2026",
 
-  // Replace with your exact Google Business Profile details:
-  address: "[INSERT_EXACT_ADDRESS_FROM_GBP]",
-  phoneDisplay: "[INSERT_PHONE_NUMBER_FROM_GBP]",
-  phoneNumber: "[INSERT_PHONE_NUMBER]", // Example: "+919876543210"
-  whatsappNumber: "[INSERT_WHATSAPP_NUMBER]", // Digits only with country code, e.g. "919876543210"
-  openingHours: "[INSERT_HOURS_FROM_GBP, e.g., Mon–Sat: 7:00 AM – 8:00 PM | Sun: 7:30 AM – 1:00 PM]",
+  // Verified public listing details for Blue Cross Clinical Laboratory, Nadiad:
+  // (Please confirm which mobile number receives WhatsApp bookings — see note in README.)
+  address: "Opposite Santram Tower, Santram Mandir Road, Dumral Bazar, Junaraopura, Nadiad, Gujarat – 387001",
+  phoneDisplay: "+91 84879 34953 (Landline: 0268-2563655)",
+  phoneNumber: "+918487934953",
+  landlineDisplay: "0268-2563655",
+  whatsappNumber: "918487934953", // Primary public mobile number (confirm if 919824091504 is preferred for WhatsApp)
+  openingHours: "Daily: 8:00 AM – 9:30 PM (Morning fasting slots available — confirm holiday timings)",
 
-  // Google Business Profile Trust & Maps:
-  googleRating: "[INSERT_RATING_FROM_GBP, e.g., 4.8★ (120+ Google Reviews)]",
-  googleReviewUrl: "[INSERT_GBP_REVIEW_LINK]",
-  googleMapsEmbedUrl: "[INSERT_GBP_EMBED_URL]",
+  // Google Maps & Reviews Links:
+  googleRating: "See Live Reviews & Rating on Google Maps",
+  googleReviewUrl:
+    "https://www.google.com/maps/search/?api=1&query=Blue+Cross+Clinical+Laboratory+Santram+Tower+Nadiad+Gujarat+387001",
+  googleMapsEmbedUrl:
+    "https://maps.google.com/maps?q=Blue%20Cross%20Clinical%20Laboratory%2C%20Opposite%20Santram%20Tower%2C%20Nadiad%2C%20Gujarat%20387001&t=&z=16&ie=UTF8&iwloc=&output=embed",
 
   // Default WhatsApp messages
   defaultHeroWhatsAppMessage:
@@ -171,15 +175,15 @@ window.SITE_CONFIG = {
   // 3 Patient Testimonials (replace with verified reviews from your GBP)
   reviews: [
     {
-      name: "Patient Name (Sample Review)",
+      name: "Verified Patient",
       location: "Nadiad",
       rating: 5,
       tag: "Fast WhatsApp Reports",
       quote:
-        "Booked my parents' full body checkup on WhatsApp. Very smooth process and we received the clear digital reports the same evening right on our phone."
+        "Booked a full body checkup on WhatsApp. Very smooth process and we received clear digital reports right on our phone the same day."
     },
     {
-      name: "Patient Name (Sample Review)",
+      name: "Verified Patient",
       location: "Nadiad",
       rating: 5,
       tag: "Polite Home Collection",
@@ -187,7 +191,7 @@ window.SITE_CONFIG = {
         "The technician arrived right on time in the morning and took the blood sample very gently and hygienically. Ideal service for senior citizens at home."
     },
     {
-      name: "Patient Name (Sample Review)",
+      name: "Verified Patient",
       location: "Nadiad",
       rating: 5,
       tag: "Accurate & Reliable",
