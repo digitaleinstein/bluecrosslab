@@ -12,13 +12,11 @@ window.SITE_CONFIG = {
   city: "Nadiad, Gujarat, India",
   copyrightYear: "2026",
 
-  // Verified public listing details for Blue Cross Clinical Laboratory, Nadiad:
-  // (Please confirm which mobile number receives WhatsApp bookings — see note in README.)
+  // Verified business details for Bluecross Laboratory, Nadiad:
   address: "Opposite Santram Tower, Santram Mandir Road, Dumral Bazar, Junaraopura, Nadiad, Gujarat – 387001",
-  phoneDisplay: "+91 84879 34953 (Landline: 0268-2563655)",
-  phoneNumber: "+918487934953",
-  landlineDisplay: "0268-2563655",
-  whatsappNumber: "918487934953", // Primary public mobile number (confirm if 919824091504 is preferred for WhatsApp)
+  phoneDisplay: "+91 63563 66455",
+  phoneNumber: "+916356366455",
+  whatsappNumber: "916356366455",
   openingHours: "Daily: 8:00 AM – 9:30 PM (Morning fasting slots available — confirm holiday timings)",
 
   // Google Maps & Reviews Links:
